@@ -27,7 +27,7 @@
     "base"
   ],
   "author": "CryptoGift DAO Team",
-  "license": "MIT",
+  "license": "SEE LICENSE IN ../LICENSE",
   "dependencies": {
     "@modelcontextprotocol/server-filesystem": "^1.0.0",
     "openai": "^4.77.0",

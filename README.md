@@ -1,5 +1,9 @@
 # 🏛️ CryptoGift Wallets DAO
 
+> **Source-Available | Noncommercial Use Only**
+> This software is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+> Commercial use requires a separate license. See [COMMERCIAL.md](COMMERCIAL.md) for details.
+
 > From zero to Web3—together. Learn. Earn. Co-govern.
 
 ## 🤖 INICIO RÁPIDO PARA CLAUDE SESSIONS
@@ -321,17 +325,27 @@ npm start
 - **Forum**: https://forum.cryptogift-wallets.com
 - **Docs**: https://docs.cryptogift-wallets.com
 
-## 🤝 Contribuir
+## 🤝 Contributing
 
-1. Fork el repositorio
-2. Crea tu feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push al branch (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
+Contributions are welcome under the project license. By submitting a pull request,
+you agree that your contributions will be licensed under the same
+[PolyForm Noncommercial License 1.0.0](LICENSE) terms.
 
-## 📄 Licencia
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-MIT - Ver [LICENSE](LICENSE) para detalles
+## 📄 License
+
+This project is **source-available** under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+
+- **Permitted**: Personal use, research, evaluation, educational use, nonprofit use
+- **Requires commercial license**: Production deployment, SaaS offering, revenue generation, resale
+- **Contact**: [dao@cryptogift-wallets.com](mailto:dao@cryptogift-wallets.com) for commercial licensing
+
+See [COMMERCIAL.md](COMMERCIAL.md) for full commercial terms and [NOTICE](NOTICE) for third-party attributions.
 
 ## ⚠️ Disclaimer
 
@@ -352,3 +366,9 @@ Este proyecto está en desarrollo activo. Los smart contracts no han sido audita
 ---
 
 *Built with ❤️ by CryptoGift Wallets Community*
+
+---
+
+Copyright (c) 2024-2026 MBXarts - The Moon in a Box. All rights reserved.
+
+Made by mbxarts.com The Moon in a Box property | Co-Author: Godez22
