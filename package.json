@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "CryptoGift Wallets DAO - Smart Contracts and Dashboard",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
